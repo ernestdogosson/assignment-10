@@ -30,52 +30,59 @@ body {
 	padding: 1.25rem;
 }
 
-.grid__item {
-	border: solid;
-}
-
 .one {
 	grid-area: 1 / 1 / 4 / 3;
+	background-color: #007f5f;
 }
 
 .two {
 	grid-area: 4 / 1 / 7 / 3;
+	background-color: #2b9348;
 }
 
 .three {
 	grid-area: 1 / 3 / 7 / 5;
+	background-color: #80b918;
 }
 
 .four {
 	grid-area: 1 / 5 / 3 / -1;
+	background-color: #dddf00;
 }
 
 .five {
 	grid-area: 3 / 5 / 5 / -1;
+	background-color: #eeef20;
 }
 
 .six {
 	grid-area: 5 / 5 / 7 / -1;
+	background-color: #ffff3f;
 }
 
 .seven {
 	grid-area: 7 / 1 / 11 / 3;
+	background-color: #55a630;
 }
 
 .eight {
 	grid-area: 7 / 3 / 9 / 4;
+	background-color: #aacc00;
 }
 
 .nine {
 	grid-area: 9 / 3 / 11 / 4;
+	background-color: #bfd200;
 }
 
 .ten {
 	grid-area: 7 / 4 / 11 / 6;
+	background-color: #d4d700;
 }
 
 .eleven {
 	grid-area: 7 / 6 / 11 / -1;
+	background-color: #007f5f;
 }
 
 .twelve {
@@ -91,4 +98,5 @@ body {
 	margin-right: -1.25rem;
 	margin-bottom: -1.25rem;
 	padding: 1.25rem;
+	background-color: #9bc1bc;
 }
